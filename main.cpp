@@ -30,20 +30,35 @@ void sum_squares() {
     (void)acc;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int lucid_summit();
-extern "C" void serene_maple();
-extern "C" void lucid_meadow();
-extern "C" void vivid_boulder();
-extern "C" void misty_canyon();
+extern "C" void amber_orbit();
+extern "C" void silver_canyon();
+extern "C" void sable_beacon();
 
 int main() {
     binomial_small();
     sum_range();
     count_vowels();
     sum_squares();
-    serene_maple();
-    lucid_meadow();
-    vivid_boulder();
-    misty_canyon();
+    max_of_two();
+    divisor_count();
+    amber_orbit();
+    silver_canyon();
+    sable_beacon();
     return lucid_summit();
 }
